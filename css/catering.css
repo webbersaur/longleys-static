@@ -148,3 +148,59 @@
 
 /* Active nav link */
 .nav-list .active { color: var(--green-light); }
+
+/* ---- Holiday Catering Menu (half / full tray prices) ---- */
+.holiday-menu { scroll-margin-top: 74px; }
+
+.holiday-intro {
+  max-width: 640px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.holiday-print { margin: 1rem auto 0; }
+
+.holiday-intro a { color: var(--green-dark); font-weight: 600; }
+
+.tray-grid {
+  columns: 2 340px;
+  column-gap: 3rem;
+}
+
+.tray-table {
+  width: 100%;
+  border-collapse: collapse;
+  break-inside: avoid;
+  margin-bottom: 2rem;
+}
+
+.tray-table caption {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: left;
+  color: var(--green-dark);
+  padding-bottom: 0.4rem;
+}
+
+.tray-table thead th {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: right;
+  white-space: nowrap;
+  padding: 0.35rem 0 0.35rem 0.75rem;
+  border-top: 2px solid var(--green-mid);
+}
+
+.tray-table thead th:first-child { text-align: left; padding-left: 0; }
+
+.tray-table tbody th { font-weight: 400; text-align: left; padding: 0.4rem 0; }
+
+.tray-table tbody td {
+  width: 5rem;
+  text-align: right;
+  font-weight: 600;
+  padding: 0.4rem 0 0.4rem 0.75rem;
+}
+
+.tray-table tbody tr { border-top: 1px solid rgba(0, 0, 0, 0.08); }

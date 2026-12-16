@@ -72,6 +72,11 @@
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "11:30", "closes": "02:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "00:00" }
     ],
+    "specialOpeningHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-24", "validThrough": "2026-12-24", "opens": "11:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-25", "validThrough": "2026-12-25", "opens": "00:00", "closes": "00:00" },
+      { "@type": "OpeningHoursSpecification", "validFrom": "2027-01-01", "validThrough": "2027-01-01", "opens": "17:00", "closes": "02:00" }
+    ],
     "menu": "https://longleysct.com/menu/",
     "hasMenu": "https://longleysct.com/menu/",
     "acceptsReservations": "https://www.opentable.com/r/longleys-reservations-branford",
@@ -135,6 +140,19 @@
     </div>
   </section>
 
+  <!-- Holiday hours: hides itself after data-expires (js/main.js) -->
+  <section class="holiday-hours" aria-labelledby="holiday-hours-title" data-expires="2027-01-02T02:00:00-05:00">
+    <div class="container">
+      <h2 id="holiday-hours-title">Holiday Hours</h2>
+      <ul>
+        <li data-expires="2026-12-24T23:59:59-05:00"><strong>Christmas Eve</strong> Open until 6 PM</li>
+        <li data-expires="2026-12-25T23:59:59-05:00"><strong>Christmas Day</strong> Closed</li>
+        <li data-expires="2027-01-01T02:00:00-05:00"><strong>New Year's Eve</strong> Party all night</li>
+        <li><strong>New Year's Day</strong> Open at 5 PM</li>
+      </ul>
+    </div>
+  </section>
+
   <!-- Quick Highlights -->
   <section class="highlights">
     <a href="#events" class="highlight-panel" style="background-image:url('images/tacos-platter.jpg')">
@@ -165,6 +183,22 @@
         <span class="panel-btn">View Lineup</span>
       </div>
     </a>
+  </section>
+
+  <!-- Holiday catering promo: hides itself after data-expires (js/main.js) -->
+  <section id="holiday-catering" class="promo promo-holiday" data-expires="2026-12-31T23:59:59-05:00">
+    <div class="container promo-inner">
+      <figure class="promo-figure fade-in">
+        <a href="catering-menu/#holiday"><img src="images/longleys-holiday-catering-menu-branford-ct.webp" alt="Longley's Restaurant Holiday Catering Menu with half tray and full tray prices for appetizers, salads, sides, chicken, pasta, meat and seafood, plus party platters. Call 203-488-5553 to order." width="1000" height="1295" loading="lazy"></a>
+      </figure>
+      <div class="promo-copy fade-in">
+        <span class="promo-kicker">Holiday Catering</span>
+        <h2>Let Us Do the Cooking</h2>
+        <p>Order half or full trays for your holiday table, from stuffed mushrooms and shrimp cocktail to lasagna, short ribs and stuffed sole. Vegetable, cheese, and meat and cheese platters too.</p>
+        <p>Call <a href="tel:2034885553">(203) 488-5553</a> to place your holiday catering order.</p>
+        <a href="catering-menu/#holiday" class="btn btn-primary">See Menu &amp; Prices</a>
+      </div>
+    </div>
   </section>
 
   <!-- Wings promo -->
